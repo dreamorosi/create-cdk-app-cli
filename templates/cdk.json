@@ -120,6 +120,7 @@
     "@aws-cdk/aws-cloudfront:defaultViewerProtocolPolicyRedirectToHttps": true,
     "@aws-cdk/aws-apigateway:logGroupDestinationArnWithoutWildcard": true,
     "@aws-cdk/aws-stepfunctions-tasks:evaluateExpressionDedicatedFunction": true,
-    "@aws-cdk/core:defaultCrossStackReferences": "weak"
+    "@aws-cdk/core:defaultCrossStackReferences": "weak",
+    "@aws-cdk/aws-iam:importedUserAndGroupStackSafeDefaultPolicyName": true
   }
 }
