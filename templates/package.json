@@ -16,7 +16,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "@types/node": "26.6.11",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.166",
     "aws-cdk": "2.1150.0",
     "esbuild": "^0.28.2",
     "typescript": "~7.0.2",
