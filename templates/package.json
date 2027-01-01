@@ -19,7 +19,7 @@
     "@types/aws-lambda": "^8.10.164",
     "aws-cdk": "2.1150.0",
     "esbuild": "^0.28.2",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vitest": "^5.1.2"
   },
   "dependencies": {
